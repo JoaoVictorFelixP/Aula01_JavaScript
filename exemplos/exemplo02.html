@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="utf-8">
+        <title>Exemplo 2 de JavaScript</title>
+    </head>
+    <body>
+        <h1>Exemplo 2 - JavaScript</h1>
+        <p>Entrada de dados com as funções de prompt</p>
+
+        <script>
+            // prompt para que o usuário possa digitar e definir as variáveis
+            let nome = prompt("Qual é o seu nome?");
+            let idade = prompt("Qual é a sua idade?");
+            let cidade = prompt("Em que cidade você mora?");
+
+            // * para multiplicar
+            let diasVividos = idade * 365 - 365;
+
+            alert(`Seu nome é ${nome} e mora em ${cidade}.`);
+            alert(`Você tem ${idade} anos e já viveu pelo menos ${diasVividos} dias.`);
+
+            console.log();
+        </script>
+    </body>
+
+</html>

@@ -1,0 +1,28 @@
+<DOCTYPE html>
+    <html lang="pt-BR">
+        <head>
+            <meta charset="utf-8">
+            <title>Exercício 2 - JavaScript</title>
+        </head>
+        <body>
+            <h1> Exercício 2 - JavaScript</h1>
+            <p>
+                Use a função prompt duas vezes: para pedir um número e depois outro ao usuário.
+                Calcule e armazene a soma dos valores em uma variável.
+                Em seguida, mostre a operação matemática completa com seu resultado usando um alert 
+                e INTERPOLAÇÃO de variáveis. 
+                Exemplo: o usuário digitou 8 e depois 5. Mostre no alert: 8 + 5 = 13.
+            </p>
+
+            <script>
+                /* Executando com Number(prompt) o prompt que define algo digitado automaticamente
+                como string já define domo int (Lembra Python) */
+                let num01 = Number(prompt("Digite o primeiro número da soma:"));
+                let num02  = Number(prompt("Digite o segundo número da soma:"));
+                let soma = num01 + num02;
+
+                alert(`Soma de ${num01} + ${num02} = ${soma}`);
+            </script>
+        </body>
+
+    </html>

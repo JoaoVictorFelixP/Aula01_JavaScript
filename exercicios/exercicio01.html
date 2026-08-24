@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="utf-8">
+        <title>Exercício 1 de JavaScript</title>
+    </head>
+    <body>
+        <h1>Exercício 1 - JavaScript</h1>
+        <p>
+            Declare em JavaScript três variáveis: uma com seu nome, uma com sua idade  (numérica) e uma com
+            a cidade onde você mora. Armazene em uma outra variável a quantidade aproximada de dias que você
+            já viveu (sua idade multiplicada por 365 de dias em um ano - 365).
+            Mostre em um alert, usando CONCATENAÇÃO uma mensagem do tipo: "Meu nome é seu_nome e moro em 
+            sua_cidade"
+            Mostre em outro alert, usando INTERPOLAÇÃO uma mensagem mensagem do tipo: "Tenho X anos e já vivi 
+            pelo menos Y dias".
+
+        </p>
+
+        <script>
+            let nome = "João Victor";
+            let idade = 19;
+            let cidade = "Marília";
+
+            let diasVividos = idade * 365 - 365;
+
+            alert("Meu nome é " + nome + " e moro em " + cidade + ".");
+            alert(`Tenho ${idade} anos e já vivi pelo menos ${diasVividos} dias.`);
+
+            console.log();
+        </script>
+    </body>
+
+</html>
