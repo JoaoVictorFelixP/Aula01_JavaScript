@@ -1,0 +1,30 @@
+<DOCTYPE html>
+    <html lang="pt-br">
+        <head>
+            <meta charset="utf-8">
+            <title> Exemplo 3 JavaScript</title>
+        </head>
+        <body>
+            <h1>Exemplo 3 - JavaScript</h1>
+            <script>
+                let querSair = confirm("Deseja realmente sair do sistema?");
+                /* se o usuário clicar em OK, querSair reccebe true.
+                se clicar em Cancelar, recebe false */
+
+                // If usando a própria variável como condição
+                if (querSair){
+                    alert("Encerrando o sistema... até a próxima!");
+                } else {
+                    alert("Sistema ativo! Você continua conectado.");
+                }
+
+                let linguagem = "JavaScript";
+
+                // Listas é igual no C
+                let linguagens = ["C", "HTML", "CSS", "JavaScript", "php"];
+                linguagens[0];
+
+                alert(`Minha linguagem favorita é ${linguagens[0]}`);
+            </script>
+        </body>
+    </html>
